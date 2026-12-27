@@ -1,0 +1,179 @@
+{
+  "apps": [
+    {
+      "name": "高德地图车机版",
+      "version": "9.5.0",
+      "pkg": "com.autonavi.amapauto",
+      "verified": true,
+      "note": "官方车机版，容器内已验证；定位走注入，导航播报正常",
+      "url": "https://mapdownload.autonavi.com/apps/auto/manual/V950/Auto_9.5.0.600013_release_signed.apk",
+      "size": 154947836,
+      "type": "app"
+    },
+    {
+      "name": "高德地图车机版（旧版）",
+      "version": "7.5.0",
+      "pkg": "com.autonavi.amapauto",
+      "verified": true,
+      "note": "9.5 卡顿时退回此版，功能少但更轻",
+      "url": "https://mapdownload.autonavi.com/apps/auto/manual/V750/Auto_7.5.0.600064_release.apk",
+      "size": 108386451,
+      "type": "app"
+    },
+    {
+      "name": "网易云音乐车机版（跑跑改版）",
+      "pkg": "com.netease.cloudmusic.iot",
+      "verified": true,
+      "note": "跑跑桌面改版约80多M，此前真车在用；来源 paopao.buildreason.com 发布页，无公开直链，下好从文件页装入",
+      "type": "app"
+    },
+    {
+      "name": "喜马拉雅车机版",
+      "version": "7.3.11.02",
+      "pkg": "com.ximalaya.ting.android.car",
+      "note": "官方直链（car.ximalaya.com 接口），待容器验证",
+      "url": "https://apk.pcdn.xmcdn.com/storages/a5e1-audiofreehighqps/EC/AC/GAqh4moO22FoAuXDPAUAseiI.apk",
+      "size": 48612156,
+      "type": "app"
+    },
+    {
+      "name": "QQ音乐车机版（官方旧版）",
+      "version": "1.9.5.18",
+      "pkg": "com.tencent.qqmusiccar",
+      "note": "腾讯官方 CDN 直链，版本较旧先测容器显示；新版无公开直链",
+      "url": "https://dldir1.qq.com/music/androidcar/qqmusiccar_1.9.5.18_android_release.apk",
+      "size": 10841099,
+      "type": "app"
+    },
+    {
+      "name": "百度地图车机版",
+      "pkg": "com.baidu.naviauto",
+      "note": "官方 carmap.baidu.com 下载，CDN 直链有防盗链暂不内置，下好从文件页装入",
+      "type": "app"
+    },
+    {
+      "name": "哔哩哔哩 HD",
+      "version": "2.5.0",
+      "pkg": "tv.danmaku.bilibilihd",
+      "note": "无官方公开直链，应用商店下载后从文件页装入；视频解码与登录是主要风险点",
+      "type": "app"
+    },
+    {
+      "name": "NewPipe 视频",
+      "version": "0.29.3",
+      "pkg": "org.schabi.newpipe",
+      "note": "开源视频客户端，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+      "size": 16980865,
+      "type": "app"
+    },
+    {
+      "name": "LibreTube 视频",
+      "version": "32.1",
+      "pkg": "com.github.libretube",
+      "note": "开源视频客户端，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
+      "size": 9253519,
+      "type": "app"
+    },
+    {
+      "name": "mpv 播放器",
+      "version": "2026-09-17",
+      "pkg": "is.xyz.mpv",
+      "note": "开源本地视频播放器 arm64，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-default-arm64-v8a-release.apk",
+      "size": 34290346,
+      "type": "app"
+    },
+    {
+      "name": "Auxio 音乐",
+      "version": "4.1.5",
+      "pkg": "org.oxycblt.auxio",
+      "note": "开源本地音乐播放器，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/OxygenCobalt/Auxio/releases/download/v4.1.5/Auxio_v4.1.5.apk",
+      "size": 11149659,
+      "type": "app"
+    },
+    {
+      "name": "ViMusic 音乐",
+      "version": "0.5.4",
+      "pkg": "it.vfsfitvnm.vimusic",
+      "note": "开源在线音乐，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/vfsfitvnm/ViMusic/releases/download/v0.5.4/app-release.apk",
+      "size": 2698300,
+      "type": "app"
+    },
+    {
+      "name": "InnerTune 音乐",
+      "version": "0.5.10",
+      "pkg": "com.zionhuang.music",
+      "note": "开源在线音乐 arm64，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/z-huang/InnerTune/releases/download/v0.5.10/InnerTune_v0.5.10_full_arm64-v8a.apk",
+      "size": 25801587,
+      "type": "app"
+    },
+    {
+      "name": "Retro Music 音乐",
+      "version": "7.0.3",
+      "pkg": "code.name.monkey.retromusic",
+      "note": "开源本地音乐播放器，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-normal-release.apk",
+      "size": 9634464,
+      "type": "app"
+    },
+    {
+      "name": "Organic Maps 地图",
+      "version": "2026.12.26-2",
+      "pkg": "app.organicmaps.web",
+      "note": "开源离线地图导航，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.26-2-android/OrganicMaps-26122602-web-release.apk",
+      "size": 66138957,
+      "type": "app"
+    },
+    {
+      "name": "Amaze 文件",
+      "version": "3.11.5",
+      "pkg": "com.amaze.filemanager",
+      "note": "开源文件管理器，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/TeamAmaze/AmazeFileManager/releases/download/v3.11.5/app-fdroid-release.apk",
+      "size": 11996097,
+      "type": "app"
+    },
+    {
+      "name": "Material Files 文件",
+      "version": "1.7.5",
+      "pkg": "me.zhanghai.android.files",
+      "note": "开源文件管理器，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
+      "size": 13747821,
+      "type": "app"
+    },
+    {
+      "name": "Breezy Weather 天气",
+      "version": "6.2.3",
+      "pkg": "org.breezyweather",
+      "note": "开源天气 arm64，GitHub 官方直链，待容器验证",
+      "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk",
+      "size": 15850727,
+      "type": "app"
+    }
+  ],
+  "walls": [
+    {
+      "name": "侠客舞剑",
+      "type": "video",
+      "size": 1527882,
+      "note": "无声循环视频壁纸，凹槽剪影舞剑（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/sword-dance.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/sword-dance-thumb.jpg"
+    },
+    {
+      "name": "侠客静立",
+      "type": "image",
+      "size": 46992,
+      "note": "凹槽剪影静态壁纸原图（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/swordsman-wallpaper.png",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/swordsman-wallpaper.png"
+    }
+  ]
+}
