@@ -174,6 +174,46 @@
       "note": "凹槽剪影静态壁纸原图（资源库直链）",
       "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/swordsman-wallpaper.png",
       "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/swordsman-wallpaper.png"
+    },
+    {
+      "name": "金克丝",
+      "type": "image",
+      "size": 173041,
+      "note": "蓝发双辫静态壁纸（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/jinx.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/jinx.jpg"
+    },
+    {
+      "name": "蓝蜘蛛侠",
+      "type": "image",
+      "size": 182462,
+      "note": "蓝黑蜘蛛侠静态壁纸（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/spiderman-blue.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/spiderman-blue.jpg"
+    },
+    {
+      "name": "小黄人",
+      "type": "image",
+      "size": 147939,
+      "note": "小黄人静态壁纸（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/minions.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/minions.jpg"
+    },
+    {
+      "name": "大眼黑猫",
+      "type": "video",
+      "size": 11743107,
+      "note": "高清原画循环视频壁纸，大眼黑猫（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat-thumb.jpg"
+    },
+    {
+      "name": "大眼黑猫2",
+      "type": "video",
+      "size": 17127797,
+      "note": "高清原画循环视频壁纸，大眼黑猫（资源库直链）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat-2.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat-2-thumb.jpg"
     }
   ]
 }
