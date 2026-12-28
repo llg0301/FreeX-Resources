@@ -214,6 +214,102 @@
       "note": "高清原画循环视频壁纸，大眼黑猫（资源库直链）",
       "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat-2.mp4",
       "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/black-cat-2-thumb.jpg"
+    },
+    {
+      "name": "银河湖畔",
+      "type": "image",
+      "size": 776020,
+      "note": "高清静态壁纸，银河山湖夜空（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/milky-lake.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/milky-lake.jpg"
+    },
+    {
+      "name": "城市夜景",
+      "type": "image",
+      "size": 4542285,
+      "note": "高清静态壁纸，城市天际线夜景（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/city-night.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/city-night.jpg"
+    },
+    {
+      "name": "海洋落日",
+      "type": "image",
+      "size": 441726,
+      "note": "高清静态壁纸，海浪落日（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/ocean-sunset.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/ocean-sunset.jpg"
+    },
+    {
+      "name": "雾林山峦",
+      "type": "image",
+      "size": 2837882,
+      "note": "高清静态壁纸，雾气森林山峦（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/forest-fog.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/forest-fog.jpg"
+    },
+    {
+      "name": "荒漠公路",
+      "type": "image",
+      "size": 1882425,
+      "note": "高清静态壁纸，荒漠公路远山（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/desert-road.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/desert-road.jpg"
+    },
+    {
+      "name": "极光海岸",
+      "type": "image",
+      "size": 1761750,
+      "note": "高清静态壁纸，极光雪山海岸（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/aurora-coast.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/aurora-coast.jpg"
+    },
+    {
+      "name": "霓虹小巷",
+      "type": "image",
+      "size": 408322,
+      "note": "高清静态壁纸，赛博霓虹城市夜景（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/neon-alley.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/neon-alley.jpg"
+    },
+    {
+      "name": "深蓝抽象",
+      "type": "image",
+      "size": 1438298,
+      "note": "高清静态壁纸，深蓝紫极简抽象（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/abstract-blue.jpg",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/abstract-blue.jpg"
+    },
+    {
+      "name": "极光之舞",
+      "type": "video",
+      "size": 5815242,
+      "note": "高清动态壁纸，极光雪峰夜空（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/aurora-live.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/aurora-live-thumb.jpg"
+    },
+    {
+      "name": "海浪航拍",
+      "type": "video",
+      "size": 15809705,
+      "note": "4K动态壁纸，航拍海浪沙滩（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/ocean-live.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/ocean-live-thumb.jpg"
+    },
+    {
+      "name": "城市车流",
+      "type": "video",
+      "size": 11028572,
+      "note": "4K动态壁纸，城市夜景车流延时（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/city-live.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/city-live-thumb.jpg"
+    },
+    {
+      "name": "银河延时",
+      "type": "video",
+      "size": 13856082,
+      "note": "高清动态壁纸，银河山峦延时（Pexels免费授权）",
+      "url": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/milky-live.mp4",
+      "thumb": "https://raw.githubusercontent.com/llg0301/FreeX-Resources/main/wallpapers/milky-live-thumb.jpg"
     }
   ]
 }
