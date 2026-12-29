@@ -1,6 +1,34 @@
 {
   "apps": [
     {
+      "name": "喜马拉雅手机版（窄屏试）",
+      "pkg": "com.ximalaya.ting.android",
+      "layout": "narrow",
+      "note": "【窄宽适配·三分格推荐】手机版窄屏布局试装；无官方公开直链，手机应用商店下载后从文件页装入",
+      "type": "app"
+    },
+    {
+      "name": "QQ音乐手机版（窄屏试）",
+      "pkg": "com.tencent.qqmusic",
+      "layout": "narrow",
+      "note": "【窄宽适配·三分格推荐】手机版窄屏布局试装；无官方公开直链，手机应用商店下载后从文件页装入",
+      "type": "app"
+    },
+    {
+      "name": "网易云音乐手机版（窄屏试）",
+      "pkg": "com.netease.cloudmusic",
+      "layout": "narrow",
+      "note": "【窄宽适配·三分格推荐】手机版窄屏布局试装；无官方公开直链，手机应用商店下载后从文件页装入",
+      "type": "app"
+    },
+    {
+      "name": "哔哩哔哩手机版（窄屏试）",
+      "pkg": "tv.danmaku.bili",
+      "layout": "narrow",
+      "note": "【窄宽适配·三分格推荐】手机版窄屏布局试装；无官方公开直链，手机应用商店下载后从文件页装入",
+      "type": "app"
+    },
+    {
       "name": "网易云音乐车机版（跑跑改版）",
       "pkg": "com.netease.cloudmusic.iot",
       "verified": true,
